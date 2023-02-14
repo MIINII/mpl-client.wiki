@@ -1,6 +1,6 @@
 촉촉한..플레이...리스트....촥촥
 
-#🔏 Code & GitHub Convention
+# 🔏 Code & GitHub Convention
 
 ## 💬 Code Convention
 - CamelCase
