@@ -18,3 +18,6 @@
 - 커밋 메세지 영어 사용
 - YYMMDD {message}
 - Issue 해결시 commit 에 Issue번호 참조 **必**
+
+# 📁 Folder Structure
+<img src="https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F77069077-75a2-4fe0-af76-004afe7e9292%2F%25E1%2584%2589%25E1%2585%25B3%25E1%2584%258F%25E1%2585%25B3%25E1%2584%2585%25E1%2585%25B5%25E1%2586%25AB%25E1%2584%2589%25E1%2585%25A3%25E1%2586%25BA_2022-12-03_%25E1%2584%258B%25E1%2585%25A9%25E1%2584%258C%25E1%2585%25A5%25E1%2586%25AB_12.23.23.png?id=9669b788-de38-4366-bc6f-1811a48a1d81&table=block&spaceId=963c3701-905e-4d83-9b0c-203c97fdc6d7&width=2000&userId=c34bdeec-7162-432d-a04e-1e67e070965f&cache=v2" width="400" />
