@@ -14,7 +14,7 @@
   - Exception Handler (Error Code)
 - Timestamped (BaseEntity)
 
-## GitHub Convention
+## <img src="https://user-images.githubusercontent.com/83333217/218765079-078c6226-9ea8-484a-b264-21785ff6770f.png" width="22" align="baseline" /> GitHub Convention
 - 커밋 메세지 영어 사용
 - YYMMDD {message}
 - Issue 해결시 commit 에 Issue번호 참조 **必**
